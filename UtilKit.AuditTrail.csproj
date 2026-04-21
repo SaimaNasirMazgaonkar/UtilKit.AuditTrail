@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net6.0;net7.0;net8.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <PackageId>UtilKit.AuditTrail</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>SaimaNasirMazgaonkar</Authors>
+    <Description>Automatic EF Core change tracking via interceptor. Logs every Insert, Update, Delete with OldValue, NewValue, ChangedBy, IP address. Configurable table/column skip lists. Same transaction as your data changes. One line setup.</Description>
+    <PackageTags>audit;trail;efcore;change-tracking;interceptor;logging</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/SaimaNasirMazgaonkar/UtilKit.AuditTrail</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SaimaNasirMazgaonkar/UtilKit.AuditTrail</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="6.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="6.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.2.0" />
+  </ItemGroup>
+
+</Project>
